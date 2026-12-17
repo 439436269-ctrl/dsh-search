@@ -1,7 +1,7 @@
 {
   "name": "@vfvrpq/dsh-search",
-  "version": "0.1.2",
-  "description": "DeepSeek first-party Search/Fetch API for DeepSeek Harness: three tools (deepseek_search / deepseek_fetch / deepseek_research) that return structured, reranked web results with search operators, page-to-Markdown fetching, and cost-aware defaults.",
+  "version": "0.1.3",
+  "description": "[DSH 0.3.0-rc.3 ✓] DeepSeek first-party Search/Fetch API for DeepSeek Harness: three tools (deepseek_search / deepseek_fetch / deepseek_research) that return structured, reranked web results with search operators, page-to-Markdown fetching, and cost-aware defaults.",
   "type": "module",
   "license": "MIT",
   "author": "439436269-ctrl",
@@ -61,7 +61,8 @@
         "0.2.0-rc.2": "compatible",
         "0.2.1-rc.2": "compatible",
         "0.2.2-rc.1": "compatible",
-        "0.3.0-rc.2": "compatible"
+        "0.3.0-rc.2": "compatible",
+        "0.3.0-rc.3": "compatible"
       }
     }
   },
